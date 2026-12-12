@@ -1,5 +1,20 @@
-# Python-Assessment-Sem-3-
-Unit Converter
-In everyday applications such as education, engineering, health, logistics, and travel, users often need to convert values between different measurement systems. Performing these conversions manually is time-consuming and prone to errors, especially when switching between metric and imperial units.
+# Unit Converter
 
-The objective of this project is to design and develop a web-based unit converter that allows users to accurately convert commonly used units such as kilometers to miles and kilograms to pounds through a simple and user-friendly interface. The system should provide instant results and maintain a temporary history of conversions for the current user session.
+A small Flask web app that converts between common units and remembers your recent conversions.
+
+## Features
+- Kilometres and miles, kilograms and pounds, both directions
+- History of the last five conversions, kept per browser session
+
+> The HTML template is not included in this repository, so add `templates/index.html` before running.
+
+## Run
+```bash
+pip install flask
+python app.py
+```
+Open http://127.0.0.1:5000
+
+**Built with:** Python, Flask, HTML
+
+*Semester 3 Python assessment.*
